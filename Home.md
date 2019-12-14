@@ -5,7 +5,6 @@ Contactor insurance between hospital and insurance company
 ### Feature
 * Hospital can add information to form.
 * User can choose the insurance company of their own.
-* User can search insurance number.
 
 ## Epic 2: Application can send the form to check with the insurance database.
 ### Feature
@@ -18,6 +17,11 @@ Contactor insurance between hospital and insurance company
 * Show available payment to claim.
 * Show claim history of the hospital.
 * Show insurance information for the user.
+
+## Epic 4: Users can update their insurance information.
+### Feature
+* User can add new insurance and save the detail
+* Show history of payment from insurance
 
 ## Members
 
